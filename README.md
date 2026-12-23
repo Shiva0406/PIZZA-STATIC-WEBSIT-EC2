@@ -2,7 +2,7 @@
 
 Two independent applications for Ubuntu Server 24.04 LTS EC2:
 - `01-PIZZA-STATIC-WEBSITE`: HTML/CSS/JavaScript served by Nginx on port 80.
-- `02-BURGER-DYNAMIC-WEBSITE`: HTML/CSS/JavaScript + Flask/Gunicorn + MySQL, served by Nginx on port 8081.
+- `02-BURGER-DYNAMIC-WEBSITE`: HTML/CSS/JavaScript + Flask/Gunicorn + MySQL, served by Nginx on port 8081. 
 
 No Docker or Kubernetes is used. You can deploy both on one EC2 instance.
 
