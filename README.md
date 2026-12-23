@@ -12,7 +12,7 @@ No Docker or Kubernetes is used. You can deploy both on one EC2 instance.
 | 22 | SSH | Your IP `/32` |
 | 80 | Pizza website | Your intended visitors |
 | 8081 | Burger website | Your intended visitors |
-| 3306 | MySQL | Do not expose |
+| 3306 | MySQL | Do not expose | 
 | 8000 | Gunicorn | Do not expose |
 
 MySQL and Gunicorn bind locally. Nginx is the public entry point. Use HTTPS before real customer logins; this is an educational starter, not a production payment platform.
